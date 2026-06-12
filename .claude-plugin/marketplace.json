@@ -1,0 +1,24 @@
+{
+  "name": "claude-security-plugin",
+  "owner": {
+    "name": "Praashh",
+    "email": "praashh@users.noreply.github.com"
+  },
+  "plugins": [
+    {
+      "name": "package-security-check",
+      "source": "./package-security-check",
+      "description": "Checks every package for known vulnerabilities (OSV.dev) and OpenSSF Scorecard health before installing. Warns and asks before installing anything risky.",
+      "version": "1.0.0",
+      "category": "security",
+      "keywords": [
+        "security",
+        "npm",
+        "vulnerabilities",
+        "osv",
+        "scorecard",
+        "supply-chain"
+      ]
+    }
+  ]
+}

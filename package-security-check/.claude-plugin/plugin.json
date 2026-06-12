@@ -1,0 +1,16 @@
+{
+  "name": "package-security-check",
+  "version": "1.0.0",
+  "description": "Checks every package for known vulnerabilities (OSV.dev) and OpenSSF Scorecard health before installing. Warns and asks before installing anything risky.",
+  "author": {
+    "name": "Praashh"
+  },
+  "keywords": [
+    "security",
+    "npm",
+    "vulnerabilities",
+    "osv",
+    "scorecard",
+    "supply-chain"
+  ]
+}
